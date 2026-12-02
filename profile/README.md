@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/travellabs-ai/.github/main/assets/banner.png" alt="TravelLabs — Hard problems. Think beyond boundaries." width="100%">
+  <img src="https://raw.githubusercontent.com/travellabs-ai/.github/main/assets/banner.png" alt="TravelLabs. Hard problems. Think beyond boundaries." width="100%">
 </p>
 
 **TravelLabs is FCTG's R&D division solving the hardest problems in travel with frontier AI.**
